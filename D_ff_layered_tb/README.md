@@ -1,6 +1,6 @@
 # Verif
 
-A layered SystemVerilog testbench for a D flip-flop, built as a course assignment (VDS) at PES University, B.Tech ECE.
+A layered SystemVerilog testbench for a D flip-flop.
 
 The aim was to learn how a verification environment is structured (transaction, generator, driver, monitor, scoreboard, environment) by building one for a small design, instead of driving signals from a single flat testbench.
 
@@ -32,7 +32,7 @@ generator -> mailbox1 -> driver -> [interface] -> DUT -> [interface] -> monitor 
 
 ## How to run
 
-Tool: [add simulator and version]
+Tool: vivado or any other system verilog compiler
 
 ```
 [add the compile / simulate commands you used]
