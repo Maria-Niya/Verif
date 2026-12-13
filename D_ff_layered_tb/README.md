@@ -34,9 +34,6 @@ generator -> mailbox1 -> driver -> [interface] -> DUT -> [interface] -> monitor 
 
 Tool: vivado or any other system verilog compiler
 
-```
-[add the compile / simulate commands you used]
-```
 
 The simulation runs 20 randomized transactions and writes `dump.vcd`.
 
@@ -53,5 +50,4 @@ The log prints each transaction at the generator, driver, monitor and scoreboard
 - Single simple design; this is a learning project, not a reusable verification library
 
 ## Author
-
-Niya Maria, B.Tech ECE, PES University, Bengaluru
+Niya Maria
